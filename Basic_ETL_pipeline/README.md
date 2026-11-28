@@ -1,57 +1,215 @@
-# 📊 Basic ELT Pipeline (PostgreSQL + Python + Docker)
+# 🔄 Automated ETL Pipeline (Python + Pandas + PostgreSQL + Docker)
 
-A modular, containerized **Extract, Load, Transform (ELT)** data pipeline built with Python, PostgreSQL, and Docker Compose. This project separates raw data ingestion from business transformation, mimicking real-world data warehouse architecture.
+A fully containerized **Extract, Transform, Load (ETL)** data pipeline that retrieves user records from the [Random User Generator API](https://randomuser.me/), transforms unstructured JSON responses into structured tabular data using Pandas, and loads the processed records into a PostgreSQL data warehouse.
+
+The project demonstrates an automated ETL workflow using Python, SQLAlchemy, Docker Compose, and PostgreSQL, with persistent database storage and a pgAdmin dashboard for database management.
 
 ---
 
 ## 🏗️ Architecture Overview
 
-[ ./data/raw_sales.csv ]
-│
-▼ (Step 1: Extract & Load)
-[ PostgreSQL Schema: staging.raw_sales ]
-│
-▼ (Step 2: Transform via Python)
-[ PostgreSQL Schema: analytics.daily_sales_summary ]
-
-
----
-
-## 🛠️ Tech Stack
-* **Containerization:** Docker & Docker Compose
-* **Database & Warehouse:** PostgreSQL (15-alpine) with custom schemas (`staging` and `analytics`)
-* **Management UI:** pgAdmin 4 (`http://localhost:8080`)
-* **Pipeline Scripting:** Python 3.10, Pandas, SQLAlchemy, Psycopg2
+```text
+       [ Random User Generator API ]
+                   │
+                   ▼
+          (Stage 1: Extract)
+             HTTP GET Request
+                   │
+                   ▼
+           [ Raw JSON Payload ]
+                   │
+                   ▼
+         (Stage 2: Transform)
+          Python + Pandas
+                   │
+                   ▼
+          [ Structured DataFrame ]
+                   │
+                   ▼
+           (Stage 3: Load)
+           SQLAlchemy + Pandas
+                   │
+                   ▼
+       [ PostgreSQL: warehouse ]
+                   │
+                   ▼
+          [ raw_users Table ]
+                   │
+                   ▼
+             [ pgAdmin ]
+```
 
 ---
 
 ## 📂 Project Structure
 
 ```text
-Basic_ELT_pipeline/
-├── data/
-│   └── raw_sales.csv            # Raw input dataset (simulating upstream source)
-├── docker-compose.yaml          # Multi-container orchestration (db, etl_runner, pgadmin)
-├── Dockerfile                   # Custom Python container definition for the ETL job
-├── requirements.txt             # Python pipeline dependencies
-├── init.sql                     # Database schema bootstrap script
-└── pipeline.py                  # Core Python ELT script (load raw -> transform -> analytics)
+Basic_ETL_pipeline/
+├── docker-compose.yaml       # Multi-container orchestration (db, etl_runner, pgadmin)
+├── Dockerfile                # Custom Python container image definition
+├── requirements.txt          # Python pipeline dependencies
+└── pipeline.py               # Three-stage Python ETL script
 ```
+
+---
+
 ## ⚙️ Technical Architecture & Implementation
 
 ### 1. Multi-Container Orchestration (`docker-compose.yaml`)
-The stack runs three interconnected services isolated inside a virtual bridge network:
-* **`db` (PostgreSQL Warehouse):** Uses the lightweight `postgres:15-alpine` image. Maps port `5432` to the host machine for external querying and uses a persistent named volume (`pgdata`) to ensure data survives container restarts. It includes a native **healthcheck** (`pg_isready`) so other services know precisely when the database is ready to accept connections.
-* **`etl_runner` (Python ETL Job):** Built locally via the project’s `Dockerfile`. It connects to the database using service-name resolution (`DB_HOST=db`) and uses `depends_on` with `condition: service_healthy` to guarantee it only starts *after* PostgreSQL is fully initialized.
-* **`pgadmin` (Management UI):** Runs `dpage/pgadmin4` mapped to local port `8080`, providing a visual dashboard to inspect tables and run queries.
 
-### 2. Optimized Dockerfile & Layer Caching
-The custom image uses a multi-step build strategy designed for speed and efficiency:
-* **Base Image:** Built on `python:3.10-slim` for a minimal footprint.
-* **Layer Caching Optimization:** `requirements.txt` is copied and installed *before* the application source code (`pipeline.py`). This ensures that Docker caches dependency installation layers; editing your Python script won't force Docker to reinstall pip packages from scratch during rebuilds.
+Docker Compose manages three interconnected services within an isolated Docker network:
 
-### 3. Pipeline Implementation (`pipeline.py`)
-The Python script executes a classic ETL workflow using **Requests**, **Pandas**, and **SQLAlchemy**:
-* **Extract:** Fetches live mock user JSON records from a public REST endpoint (`https://randomuser.me/api/`).
-* **Transform:** Parses nested JSON structures using a Python loop, extracts core fields (UUID, name, gender, country, email), adds an `ingested_at` timestamp, and wraps the data into a clean Pandas DataFrame.
-* **Load:** Establishes a connection to PostgreSQL using SQLAlchemy's connection string format. It utilizes `df.to_sql()` with `if_exists="append"` to automatically infer the database schema from the DataFrame and create the `raw_users` table on the fly if it does not yet exist.
+* **`db` (PostgreSQL Warehouse):** Runs `postgres:15-alpine` and creates a database named `warehouse`. It maps port `5432` to the host machine and uses a persistent named volume (`pgdata`) to preserve database records across container restarts. A native healthcheck using `pg_isready` ensures PostgreSQL is ready to accept connections.
+* **`etl_runner` (Python ETL Job):** Builds a custom image using the project's Dockerfile. It receives database connection parameters through environment variables and uses Docker Compose's `depends_on` with `condition: service_healthy` to ensure PostgreSQL is ready before the ETL process starts.
+* **`pgadmin` (Management Dashboard):** Runs `dpage/pgadmin4:latest` and exposes its web interface on port `8080` for visual database inspection and SQL query execution.
+
+### 2. External Data Extraction (Random User API)
+
+The extraction stage uses Python's `requests` library to retrieve user records from the Random User Generator REST API.
+
+* **API Endpoint:** `https://randomuser.me/api/`
+* **Request Parameter:** `results=10` retrieves ten randomly generated user records.
+* **HTTP Handling:** Uses `response.raise_for_status()` to raise an exception if the API returns an unsuccessful HTTP status code.
+* **Raw Data:** The API returns nested JSON objects containing personal information, location details, and authentication-related metadata. Only the required fields are extracted during transformation.
+
+### 3. Data Transformation (Pandas)
+
+The transformation stage processes the nested JSON response and converts it into a structured Pandas DataFrame.
+
+The pipeline extracts the following fields:
+
+| Column | Description |
+|---|---|
+| `user_id` | Unique identifier generated by the API |
+| `first_name` | User's first name |
+| `last_name` | User's last name |
+| `gender` | User's gender |
+| `country` | User's country of residence |
+| `email` | User's email address |
+| `ingested_at` | Timestamp indicating when the record was processed |
+
+**Transformation operations:**
+
+* Extracts relevant attributes from nested JSON objects.
+* Flattens the selected information into a tabular structure.
+* Generates an ingestion timestamp using `pd.Timestamp.now()`.
+* Converts the resulting list of dictionaries into a Pandas DataFrame.
+
+### 4. Database Loading (PostgreSQL + SQLAlchemy)
+
+The final stage loads the transformed DataFrame into PostgreSQL.
+
+* **Connection Management:** SQLAlchemy's `create_engine()` establishes the database connection using environment-based configuration.
+* **Automatic Table Creation:** Pandas `to_sql()` automatically creates the `raw_users` table if it does not already exist, inferring the database column types from the DataFrame.
+* **Append Strategy:** Uses `if_exists='append'` to insert new records without replacing existing data.
+* **Index Handling:** Uses `index=False` to prevent the Pandas DataFrame index from being written as an additional database column.
+
+**Target Table:** `public.raw_users`
+
+The pipeline is designed to append newly extracted records to the existing table on subsequent executions.
+
+### 5. Optimized Dockerfile & Dependency Management
+
+The custom Python image uses a lightweight containerization strategy:
+
+* **Base Image:** `python:3.10-slim` provides a minimal Python runtime.
+* **Working Directory:** Sets `/app` as the container's working directory.
+* **Layer Caching:** Copies and installs `requirements.txt` before copying `pipeline.py`. This prevents unnecessary dependency reinstallation when only application code changes.
+* **Entrypoint:** Executes `python pipeline.py` automatically when the ETL container starts.
+
+**Python Dependencies:**
+
+| Package | Purpose |
+|---|---|
+| `pandas==2.2.0` | Data manipulation and transformation |
+| `requests==2.31.0` | HTTP requests to the external REST API |
+| `psycopg2-binary==2.9.9` | PostgreSQL database adapter |
+| `sqlalchemy==2.0.25` | Database connectivity and SQL operations |
+
+---
+
+## 🚀 Quick Start & Installation
+
+### 1. Clone the Repository
+
+```bash
+git clone https://github.com/farbodf23/data-pipelines.git
+```
+
+Navigate to the project directory:
+
+```bash
+cd data-pipelines/Basic_ETL_pipeline
+```
+
+### 2. Build and Start the ETL Pipeline
+
+Build the custom Python image and start all services in detached mode:
+
+```bash
+docker compose up --build -d
+```
+
+Docker Compose will:
+1. Start the PostgreSQL container.
+2. Wait until PostgreSQL passes its healthcheck.
+3. Start the Python ETL job.
+4. Launch the pgAdmin dashboard.
+
+### 3. Monitor ETL Execution
+
+Check the Python ETL container logs:
+
+```bash
+docker compose logs etl_runner
+```
+
+You should see output similar to:
+
+```text
+--> Extracting 10 user records from API...
+--> Transforming raw JSON payload into structured format...
+--> Connecting to PostgreSQL and writing data to 'raw_users' table...
+--> Load completed successfully!
+```
+
+### 4. Verify the Loaded Data
+
+Execute a SQL query directly inside the PostgreSQL container:
+
+```bash
+docker compose exec db psql -U postgres -d warehouse -c "SELECT * FROM raw_users;"
+```
+
+Check the total number of ingested records:
+
+```bash
+docker compose exec db psql -U postgres -d warehouse -c "SELECT COUNT(*) FROM raw_users;"
+```
+
+Inspect the latest ingested records:
+
+```bash
+docker compose exec db psql -U postgres -d warehouse -c "SELECT first_name, last_name, country, ingested_at FROM raw_users ORDER BY ingested_at DESC;"
+```
+
+### 5. Access pgAdmin Dashboard
+
+Open the following URL in your browser:
+
+**URL:** http://localhost:8080
+
+**Login Credentials:**
+
+| Field | Value |
+|---|---|
+| Email | `admin@admin.com` |
+| Password | `root` |
+
+To connect pgAdmin to PostgreSQL, register a new server using these settings:
+
+| Setting | Value |
+|---|---|
+| Host | `db` |
+| Port | `5432` |
+| Maintenance Database
