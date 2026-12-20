@@ -1,0 +1,18 @@
+[2026-10-14T10:45:11.657+0000] {taskinstance.py:1956} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: lakehouse_landing_pipeline.extract_and_land_parquet manual__2026-10-14T10:45:09.092884+00:00 [queued]>
+[2026-10-14T10:45:11.664+0000] {taskinstance.py:1956} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: lakehouse_landing_pipeline.extract_and_land_parquet manual__2026-10-14T10:45:09.092884+00:00 [queued]>
+[2026-10-14T10:45:11.666+0000] {taskinstance.py:2170} INFO - Starting attempt 1 of 2
+[2026-10-14T10:45:11.681+0000] {taskinstance.py:2191} INFO - Executing <Task(PythonOperator): extract_and_land_parquet> on 2026-10-14 10:45:09.092884+00:00
+[2026-10-14T10:45:11.686+0000] {standard_task_runner.py:60} INFO - Started process 431 to run task
+[2026-10-14T10:45:11.689+0000] {standard_task_runner.py:87} INFO - Running: ['airflow', 'tasks', 'run', 'lakehouse_landing_pipeline', 'extract_and_land_parquet', 'manual__2026-10-14T10:45:09.092884+00:00', '--job-id', '11', '--raw', '--subdir', 'DAGS_FOLDER/lakehouse_pipeline.py', '--cfg-path', '/tmp/tmp4mdpzso7']
+[2026-10-14T10:45:11.692+0000] {standard_task_runner.py:88} INFO - Job 11: Subtask extract_and_land_parquet
+[2026-10-14T10:45:11.752+0000] {task_command.py:423} INFO - Running <TaskInstance: lakehouse_landing_pipeline.extract_and_land_parquet manual__2026-10-14T10:45:09.092884+00:00 [running]> on host 4ebe103d478d
+[2026-10-14T10:45:11.837+0000] {taskinstance.py:2480} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='airflow' AIRFLOW_CTX_DAG_ID='lakehouse_landing_pipeline' AIRFLOW_CTX_TASK_ID='extract_and_land_parquet' AIRFLOW_CTX_EXECUTION_DATE='2026-10-14T10:45:09.092884+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2026-10-14T10:45:09.092884+00:00'
+[2026-10-14T10:45:11.840+0000] {logging_mixin.py:188} INFO - --> Extracting mock sales data...
+[2026-10-14T10:45:11.843+0000] {logging_mixin.py:188} INFO - --> Serializing DataFrame to Parquet format...
+[2026-10-14T10:45:11.859+0000] {logging_mixin.py:188} INFO - --> Uploading /tmp/raw_sales.parquet to S3 bucket 'landing-zone'...
+[2026-10-14T10:45:11.871+0000] {credentials.py:1147} INFO - Found credentials in environment variables.
+[2026-10-14T10:45:11.939+0000] {logging_mixin.py:188} INFO - --> File successfully landed in object storage!
+[2026-10-14T10:45:11.940+0000] {python.py:201} INFO - Done. Returned value was: None
+[2026-10-14T10:45:11.952+0000] {taskinstance.py:1138} INFO - Marking task as SUCCESS. dag_id=lakehouse_landing_pipeline, task_id=extract_and_land_parquet, execution_date=20261014T104509, start_date=20261014T104511, end_date=20261014T104511
+[2026-10-14T10:45:11.984+0000] {local_task_job_runner.py:234} INFO - Task exited with return code 0
+[2026-10-14T10:45:12.001+0000] {taskinstance.py:3280} INFO - 0 downstream tasks scheduled from follow-on schedule check

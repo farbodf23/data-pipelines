@@ -1,0 +1,417 @@
+[2026-10-13T13:44:02.376+0000] {processor.py:161} INFO - Started process (PID=231) to work on /opt/airflow/dags/lakehouse_pipeline.py
+[2026-10-13T13:44:02.378+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/lakehouse_pipeline.py for tasks to queue
+[2026-10-13T13:44:02.380+0000] {logging_mixin.py:188} INFO - [2026-10-13T13:44:02.380+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/lakehouse_pipeline.py
+[2026-10-13T13:44:03.610+0000] {logging_mixin.py:188} INFO - [2026-10-13T13:44:03.602+0000] {dagbag.py:348} ERROR - Failed to import: /opt/airflow/dags/lakehouse_pipeline.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.10/site-packages/airflow/models/dagbag.py", line 344, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 883, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "/opt/airflow/dags/lakehouse_pipeline.py", line 73, in <module>
+    "depends_on_past": false,
+NameError: name 'false' is not defined
+[2026-10-13T13:44:03.613+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/lakehouse_pipeline.py
+[2026-10-13T13:44:03.635+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/lakehouse_pipeline.py took 1.262 seconds
+[2026-10-13T13:44:33.867+0000] {processor.py:161} INFO - Started process (PID=259) to work on /opt/airflow/dags/lakehouse_pipeline.py
+[2026-10-13T13:44:33.869+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/lakehouse_pipeline.py for tasks to queue
+[2026-10-13T13:44:33.875+0000] {logging_mixin.py:188} INFO - [2026-10-13T13:44:33.875+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/lakehouse_pipeline.py
+[2026-10-13T13:44:34.111+0000] {logging_mixin.py:188} INFO - [2026-10-13T13:44:34.101+0000] {dagbag.py:348} ERROR - Failed to import: /opt/airflow/dags/lakehouse_pipeline.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.10/site-packages/airflow/models/dagbag.py", line 344, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 883, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "/opt/airflow/dags/lakehouse_pipeline.py", line 73, in <module>
+    "depends_on_past": false,
+NameError: name 'false' is not defined
+[2026-10-13T13:44:34.115+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/lakehouse_pipeline.py
+[2026-10-13T13:44:34.139+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/lakehouse_pipeline.py took 0.275 seconds
+[2026-10-13T13:45:04.403+0000] {processor.py:161} INFO - Started process (PID=265) to work on /opt/airflow/dags/lakehouse_pipeline.py
+[2026-10-13T13:45:04.405+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/lakehouse_pipeline.py for tasks to queue
+[2026-10-13T13:45:04.406+0000] {logging_mixin.py:188} INFO - [2026-10-13T13:45:04.406+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/lakehouse_pipeline.py
+[2026-10-13T13:45:04.623+0000] {logging_mixin.py:188} INFO - [2026-10-13T13:45:04.619+0000] {dagbag.py:348} ERROR - Failed to import: /opt/airflow/dags/lakehouse_pipeline.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.10/site-packages/airflow/models/dagbag.py", line 344, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 883, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "/opt/airflow/dags/lakehouse_pipeline.py", line 73, in <module>
+    "depends_on_past": false,
+NameError: name 'false' is not defined
+[2026-10-13T13:45:04.624+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/lakehouse_pipeline.py
+[2026-10-13T13:45:04.645+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/lakehouse_pipeline.py took 0.245 seconds
+[2026-10-13T13:45:34.938+0000] {processor.py:161} INFO - Started process (PID=271) to work on /opt/airflow/dags/lakehouse_pipeline.py
+[2026-10-13T13:45:34.942+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/lakehouse_pipeline.py for tasks to queue
+[2026-10-13T13:45:34.944+0000] {logging_mixin.py:188} INFO - [2026-10-13T13:45:34.943+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/lakehouse_pipeline.py
+[2026-10-13T13:45:35.202+0000] {logging_mixin.py:188} INFO - [2026-10-13T13:45:35.193+0000] {dagbag.py:348} ERROR - Failed to import: /opt/airflow/dags/lakehouse_pipeline.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.10/site-packages/airflow/models/dagbag.py", line 344, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 883, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "/opt/airflow/dags/lakehouse_pipeline.py", line 73, in <module>
+    "depends_on_past": false,
+NameError: name 'false' is not defined
+[2026-10-13T13:45:35.203+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/lakehouse_pipeline.py
+[2026-10-13T13:45:35.224+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/lakehouse_pipeline.py took 0.290 seconds
+[2026-10-13T13:46:05.475+0000] {processor.py:161} INFO - Started process (PID=278) to work on /opt/airflow/dags/lakehouse_pipeline.py
+[2026-10-13T13:46:05.476+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/lakehouse_pipeline.py for tasks to queue
+[2026-10-13T13:46:05.477+0000] {logging_mixin.py:188} INFO - [2026-10-13T13:46:05.477+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/lakehouse_pipeline.py
+[2026-10-13T13:46:05.717+0000] {logging_mixin.py:188} INFO - [2026-10-13T13:46:05.713+0000] {dagbag.py:348} ERROR - Failed to import: /opt/airflow/dags/lakehouse_pipeline.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.10/site-packages/airflow/models/dagbag.py", line 344, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 883, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "/opt/airflow/dags/lakehouse_pipeline.py", line 73, in <module>
+    "depends_on_past": false,
+NameError: name 'false' is not defined
+[2026-10-13T13:46:05.719+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/lakehouse_pipeline.py
+[2026-10-13T13:46:05.740+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/lakehouse_pipeline.py took 0.268 seconds
+[2026-10-13T14:02:20.660+0000] {processor.py:161} INFO - Started process (PID=231) to work on /opt/airflow/dags/lakehouse_pipeline.py
+[2026-10-13T14:02:20.662+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/lakehouse_pipeline.py for tasks to queue
+[2026-10-13T14:02:20.663+0000] {logging_mixin.py:188} INFO - [2026-10-13T14:02:20.663+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/lakehouse_pipeline.py
+[2026-10-13T14:02:21.927+0000] {logging_mixin.py:188} INFO - [2026-10-13T14:02:21.923+0000] {dagbag.py:348} ERROR - Failed to import: /opt/airflow/dags/lakehouse_pipeline.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.10/site-packages/airflow/models/dagbag.py", line 344, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 883, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "/opt/airflow/dags/lakehouse_pipeline.py", line 73, in <module>
+    "depends_on_past": false,
+NameError: name 'false' is not defined
+[2026-10-13T14:02:21.929+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/lakehouse_pipeline.py
+[2026-10-13T14:02:21.948+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/lakehouse_pipeline.py took 1.290 seconds
+[2026-10-13T14:02:52.165+0000] {processor.py:161} INFO - Started process (PID=259) to work on /opt/airflow/dags/lakehouse_pipeline.py
+[2026-10-13T14:02:52.166+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/lakehouse_pipeline.py for tasks to queue
+[2026-10-13T14:02:52.167+0000] {logging_mixin.py:188} INFO - [2026-10-13T14:02:52.167+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/lakehouse_pipeline.py
+[2026-10-13T14:02:52.405+0000] {logging_mixin.py:188} INFO - [2026-10-13T14:02:52.400+0000] {dagbag.py:348} ERROR - Failed to import: /opt/airflow/dags/lakehouse_pipeline.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.10/site-packages/airflow/models/dagbag.py", line 344, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 883, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "/opt/airflow/dags/lakehouse_pipeline.py", line 73, in <module>
+    "depends_on_past": false,
+NameError: name 'false' is not defined
+[2026-10-13T14:02:52.408+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/lakehouse_pipeline.py
+[2026-10-13T14:02:52.439+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/lakehouse_pipeline.py took 0.277 seconds
+[2026-10-13T14:03:22.654+0000] {processor.py:161} INFO - Started process (PID=265) to work on /opt/airflow/dags/lakehouse_pipeline.py
+[2026-10-13T14:03:22.655+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/lakehouse_pipeline.py for tasks to queue
+[2026-10-13T14:03:22.656+0000] {logging_mixin.py:188} INFO - [2026-10-13T14:03:22.656+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/lakehouse_pipeline.py
+[2026-10-13T14:03:22.884+0000] {logging_mixin.py:188} INFO - [2026-10-13T14:03:22.878+0000] {dagbag.py:348} ERROR - Failed to import: /opt/airflow/dags/lakehouse_pipeline.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.10/site-packages/airflow/models/dagbag.py", line 344, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 883, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "/opt/airflow/dags/lakehouse_pipeline.py", line 73, in <module>
+    "depends_on_past": false,
+NameError: name 'false' is not defined
+[2026-10-13T14:03:22.886+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/lakehouse_pipeline.py
+[2026-10-13T14:03:22.909+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/lakehouse_pipeline.py took 0.258 seconds
+[2026-10-13T14:03:53.130+0000] {processor.py:161} INFO - Started process (PID=271) to work on /opt/airflow/dags/lakehouse_pipeline.py
+[2026-10-13T14:03:53.132+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/lakehouse_pipeline.py for tasks to queue
+[2026-10-13T14:03:53.134+0000] {logging_mixin.py:188} INFO - [2026-10-13T14:03:53.134+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/lakehouse_pipeline.py
+[2026-10-13T14:03:53.392+0000] {logging_mixin.py:188} INFO - [2026-10-13T14:03:53.387+0000] {dagbag.py:348} ERROR - Failed to import: /opt/airflow/dags/lakehouse_pipeline.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.10/site-packages/airflow/models/dagbag.py", line 344, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 883, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "/opt/airflow/dags/lakehouse_pipeline.py", line 73, in <module>
+    "depends_on_past": false,
+NameError: name 'false' is not defined
+[2026-10-13T14:03:53.393+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/lakehouse_pipeline.py
+[2026-10-13T14:03:53.417+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/lakehouse_pipeline.py took 0.290 seconds
+[2026-10-13T14:04:23.752+0000] {processor.py:161} INFO - Started process (PID=279) to work on /opt/airflow/dags/lakehouse_pipeline.py
+[2026-10-13T14:04:23.758+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/lakehouse_pipeline.py for tasks to queue
+[2026-10-13T14:04:23.763+0000] {logging_mixin.py:188} INFO - [2026-10-13T14:04:23.763+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/lakehouse_pipeline.py
+[2026-10-13T14:04:24.138+0000] {logging_mixin.py:188} INFO - [2026-10-13T14:04:24.128+0000] {dagbag.py:348} ERROR - Failed to import: /opt/airflow/dags/lakehouse_pipeline.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.10/site-packages/airflow/models/dagbag.py", line 344, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 883, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "/opt/airflow/dags/lakehouse_pipeline.py", line 73, in <module>
+    "depends_on_past": false,
+NameError: name 'false' is not defined
+[2026-10-13T14:04:24.143+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/lakehouse_pipeline.py
+[2026-10-13T14:04:24.180+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/lakehouse_pipeline.py took 0.434 seconds
+[2026-10-13T14:04:54.427+0000] {processor.py:161} INFO - Started process (PID=286) to work on /opt/airflow/dags/lakehouse_pipeline.py
+[2026-10-13T14:04:54.429+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/lakehouse_pipeline.py for tasks to queue
+[2026-10-13T14:04:54.430+0000] {logging_mixin.py:188} INFO - [2026-10-13T14:04:54.430+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/lakehouse_pipeline.py
+[2026-10-13T14:04:54.719+0000] {logging_mixin.py:188} INFO - [2026-10-13T14:04:54.688+0000] {dagbag.py:348} ERROR - Failed to import: /opt/airflow/dags/lakehouse_pipeline.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.10/site-packages/airflow/models/dagbag.py", line 344, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 883, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "/opt/airflow/dags/lakehouse_pipeline.py", line 73, in <module>
+    "depends_on_past": false,
+NameError: name 'false' is not defined
+[2026-10-13T14:04:54.730+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/lakehouse_pipeline.py
+[2026-10-13T14:04:54.754+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/lakehouse_pipeline.py took 0.329 seconds
+[2026-10-13T14:05:24.997+0000] {processor.py:161} INFO - Started process (PID=292) to work on /opt/airflow/dags/lakehouse_pipeline.py
+[2026-10-13T14:05:25.000+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/lakehouse_pipeline.py for tasks to queue
+[2026-10-13T14:05:25.006+0000] {logging_mixin.py:188} INFO - [2026-10-13T14:05:25.005+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/lakehouse_pipeline.py
+[2026-10-13T14:05:25.418+0000] {logging_mixin.py:188} INFO - [2026-10-13T14:05:25.411+0000] {dagbag.py:348} ERROR - Failed to import: /opt/airflow/dags/lakehouse_pipeline.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.10/site-packages/airflow/models/dagbag.py", line 344, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 883, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "/opt/airflow/dags/lakehouse_pipeline.py", line 73, in <module>
+    "depends_on_past": false,
+NameError: name 'false' is not defined
+[2026-10-13T14:05:25.419+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/lakehouse_pipeline.py
+[2026-10-13T14:05:25.440+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/lakehouse_pipeline.py took 0.447 seconds
+[2026-10-13T14:05:53.438+0000] {processor.py:161} INFO - Started process (PID=232) to work on /opt/airflow/dags/lakehouse_pipeline.py
+[2026-10-13T14:05:53.439+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/lakehouse_pipeline.py for tasks to queue
+[2026-10-13T14:05:53.441+0000] {logging_mixin.py:188} INFO - [2026-10-13T14:05:53.440+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/lakehouse_pipeline.py
+[2026-10-13T14:05:53.656+0000] {logging_mixin.py:188} INFO - [2026-10-13T14:05:53.652+0000] {dagbag.py:348} ERROR - Failed to import: /opt/airflow/dags/lakehouse_pipeline.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.10/site-packages/airflow/models/dagbag.py", line 344, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 883, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "/opt/airflow/dags/lakehouse_pipeline.py", line 73, in <module>
+    "depends_on_past": false,
+NameError: name 'false' is not defined
+[2026-10-13T14:05:53.657+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/lakehouse_pipeline.py
+[2026-10-13T14:05:53.676+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/lakehouse_pipeline.py took 0.240 seconds
+[2026-10-13T14:06:23.940+0000] {processor.py:161} INFO - Started process (PID=254) to work on /opt/airflow/dags/lakehouse_pipeline.py
+[2026-10-13T14:06:23.941+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/lakehouse_pipeline.py for tasks to queue
+[2026-10-13T14:06:23.943+0000] {logging_mixin.py:188} INFO - [2026-10-13T14:06:23.943+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/lakehouse_pipeline.py
+[2026-10-13T14:06:24.186+0000] {logging_mixin.py:188} INFO - [2026-10-13T14:06:24.176+0000] {dagbag.py:348} ERROR - Failed to import: /opt/airflow/dags/lakehouse_pipeline.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.10/site-packages/airflow/models/dagbag.py", line 344, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 883, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "/opt/airflow/dags/lakehouse_pipeline.py", line 73, in <module>
+    "depends_on_past": false,
+NameError: name 'false' is not defined
+[2026-10-13T14:06:24.190+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/lakehouse_pipeline.py
+[2026-10-13T14:06:24.213+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/lakehouse_pipeline.py took 0.276 seconds
+[2026-10-13T14:06:54.517+0000] {processor.py:161} INFO - Started process (PID=260) to work on /opt/airflow/dags/lakehouse_pipeline.py
+[2026-10-13T14:06:54.518+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/lakehouse_pipeline.py for tasks to queue
+[2026-10-13T14:06:54.519+0000] {logging_mixin.py:188} INFO - [2026-10-13T14:06:54.519+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/lakehouse_pipeline.py
+[2026-10-13T14:06:54.792+0000] {logging_mixin.py:188} INFO - [2026-10-13T14:06:54.742+0000] {dagbag.py:348} ERROR - Failed to import: /opt/airflow/dags/lakehouse_pipeline.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.10/site-packages/airflow/models/dagbag.py", line 344, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 883, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "/opt/airflow/dags/lakehouse_pipeline.py", line 73, in <module>
+    "depends_on_past": false,
+NameError: name 'false' is not defined
+[2026-10-13T14:06:54.819+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/lakehouse_pipeline.py
+[2026-10-13T14:06:54.851+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/lakehouse_pipeline.py took 0.337 seconds
+[2026-10-13T14:07:25.213+0000] {processor.py:161} INFO - Started process (PID=266) to work on /opt/airflow/dags/lakehouse_pipeline.py
+[2026-10-13T14:07:25.214+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/lakehouse_pipeline.py for tasks to queue
+[2026-10-13T14:07:25.215+0000] {logging_mixin.py:188} INFO - [2026-10-13T14:07:25.215+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/lakehouse_pipeline.py
+[2026-10-13T14:07:25.580+0000] {logging_mixin.py:188} INFO - [2026-10-13T14:07:25.552+0000] {dagbag.py:348} ERROR - Failed to import: /opt/airflow/dags/lakehouse_pipeline.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.10/site-packages/airflow/models/dagbag.py", line 344, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 883, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "/opt/airflow/dags/lakehouse_pipeline.py", line 73, in <module>
+    "depends_on_past": false,
+NameError: name 'false' is not defined
+[2026-10-13T14:07:25.596+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/lakehouse_pipeline.py
+[2026-10-13T14:07:25.622+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/lakehouse_pipeline.py took 0.412 seconds
+[2026-10-13T14:07:55.901+0000] {processor.py:161} INFO - Started process (PID=278) to work on /opt/airflow/dags/lakehouse_pipeline.py
+[2026-10-13T14:07:55.903+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/lakehouse_pipeline.py for tasks to queue
+[2026-10-13T14:07:55.905+0000] {logging_mixin.py:188} INFO - [2026-10-13T14:07:55.905+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/lakehouse_pipeline.py
+[2026-10-13T14:07:56.105+0000] {logging_mixin.py:188} INFO - [2026-10-13T14:07:56.099+0000] {dagbag.py:348} ERROR - Failed to import: /opt/airflow/dags/lakehouse_pipeline.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.10/site-packages/airflow/models/dagbag.py", line 344, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 883, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "/opt/airflow/dags/lakehouse_pipeline.py", line 73, in <module>
+    "depends_on_past": false,
+NameError: name 'false' is not defined
+[2026-10-13T14:07:56.106+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/lakehouse_pipeline.py
+[2026-10-13T14:07:56.124+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/lakehouse_pipeline.py took 0.226 seconds
+[2026-10-13T14:08:26.391+0000] {processor.py:161} INFO - Started process (PID=284) to work on /opt/airflow/dags/lakehouse_pipeline.py
+[2026-10-13T14:08:26.393+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/lakehouse_pipeline.py for tasks to queue
+[2026-10-13T14:08:26.395+0000] {logging_mixin.py:188} INFO - [2026-10-13T14:08:26.395+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/lakehouse_pipeline.py
+[2026-10-13T14:08:26.631+0000] {logging_mixin.py:188} INFO - [2026-10-13T14:08:26.620+0000] {dagbag.py:348} ERROR - Failed to import: /opt/airflow/dags/lakehouse_pipeline.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.10/site-packages/airflow/models/dagbag.py", line 344, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 883, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "/opt/airflow/dags/lakehouse_pipeline.py", line 73, in <module>
+    "depends_on_past": false,
+NameError: name 'false' is not defined
+[2026-10-13T14:08:26.636+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/lakehouse_pipeline.py
+[2026-10-13T14:08:26.661+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/lakehouse_pipeline.py took 0.274 seconds
+[2026-10-13T14:08:56.907+0000] {processor.py:161} INFO - Started process (PID=290) to work on /opt/airflow/dags/lakehouse_pipeline.py
+[2026-10-13T14:08:56.908+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/lakehouse_pipeline.py for tasks to queue
+[2026-10-13T14:08:56.910+0000] {logging_mixin.py:188} INFO - [2026-10-13T14:08:56.909+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/lakehouse_pipeline.py
+[2026-10-13T14:08:57.134+0000] {logging_mixin.py:188} INFO - [2026-10-13T14:08:57.115+0000] {dagbag.py:348} ERROR - Failed to import: /opt/airflow/dags/lakehouse_pipeline.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.10/site-packages/airflow/models/dagbag.py", line 344, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 883, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "/opt/airflow/dags/lakehouse_pipeline.py", line 73, in <module>
+    "depends_on_past": false,
+NameError: name 'false' is not defined
+[2026-10-13T14:08:57.135+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/lakehouse_pipeline.py
+[2026-10-13T14:08:57.159+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/lakehouse_pipeline.py took 0.254 seconds
+[2026-10-13T14:09:27.446+0000] {processor.py:161} INFO - Started process (PID=319) to work on /opt/airflow/dags/lakehouse_pipeline.py
+[2026-10-13T14:09:27.449+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/lakehouse_pipeline.py for tasks to queue
+[2026-10-13T14:09:27.450+0000] {logging_mixin.py:188} INFO - [2026-10-13T14:09:27.450+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/lakehouse_pipeline.py
+[2026-10-13T14:09:27.686+0000] {logging_mixin.py:188} INFO - [2026-10-13T14:09:27.676+0000] {dagbag.py:348} ERROR - Failed to import: /opt/airflow/dags/lakehouse_pipeline.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.10/site-packages/airflow/models/dagbag.py", line 344, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 883, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "/opt/airflow/dags/lakehouse_pipeline.py", line 73, in <module>
+    "depends_on_past": false,
+NameError: name 'false' is not defined
+[2026-10-13T14:09:27.689+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/lakehouse_pipeline.py
+[2026-10-13T14:09:27.711+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/lakehouse_pipeline.py took 0.268 seconds
+[2026-10-13T14:09:58.047+0000] {processor.py:161} INFO - Started process (PID=347) to work on /opt/airflow/dags/lakehouse_pipeline.py
+[2026-10-13T14:09:58.052+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/lakehouse_pipeline.py for tasks to queue
+[2026-10-13T14:09:58.055+0000] {logging_mixin.py:188} INFO - [2026-10-13T14:09:58.054+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/lakehouse_pipeline.py
+[2026-10-13T14:09:58.261+0000] {logging_mixin.py:188} INFO - [2026-10-13T14:09:58.257+0000] {dagbag.py:348} ERROR - Failed to import: /opt/airflow/dags/lakehouse_pipeline.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.10/site-packages/airflow/models/dagbag.py", line 344, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 883, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "/opt/airflow/dags/lakehouse_pipeline.py", line 73, in <module>
+    "depends_on_past": false,
+NameError: name 'false' is not defined
+[2026-10-13T14:09:58.262+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/lakehouse_pipeline.py
+[2026-10-13T14:09:58.283+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/lakehouse_pipeline.py took 0.241 seconds
+[2026-10-13T14:10:28.558+0000] {processor.py:161} INFO - Started process (PID=353) to work on /opt/airflow/dags/lakehouse_pipeline.py
+[2026-10-13T14:10:28.560+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/lakehouse_pipeline.py for tasks to queue
+[2026-10-13T14:10:28.561+0000] {logging_mixin.py:188} INFO - [2026-10-13T14:10:28.561+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/lakehouse_pipeline.py
+[2026-10-13T14:10:28.763+0000] {logging_mixin.py:188} INFO - [2026-10-13T14:10:28.759+0000] {dagbag.py:348} ERROR - Failed to import: /opt/airflow/dags/lakehouse_pipeline.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.10/site-packages/airflow/models/dagbag.py", line 344, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 883, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "/opt/airflow/dags/lakehouse_pipeline.py", line 73, in <module>
+    "depends_on_past": false,
+NameError: name 'false' is not defined
+[2026-10-13T14:10:28.764+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/lakehouse_pipeline.py
+[2026-10-13T14:10:28.784+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/lakehouse_pipeline.py took 0.228 seconds
+[2026-10-13T14:10:58.850+0000] {processor.py:161} INFO - Started process (PID=359) to work on /opt/airflow/dags/lakehouse_pipeline.py
+[2026-10-13T14:10:58.851+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/lakehouse_pipeline.py for tasks to queue
+[2026-10-13T14:10:58.852+0000] {logging_mixin.py:188} INFO - [2026-10-13T14:10:58.852+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/lakehouse_pipeline.py
+[2026-10-13T14:10:59.053+0000] {logging_mixin.py:188} INFO - [2026-10-13T14:10:59.048+0000] {dagbag.py:348} ERROR - Failed to import: /opt/airflow/dags/lakehouse_pipeline.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.10/site-packages/airflow/models/dagbag.py", line 344, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 883, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "/opt/airflow/dags/lakehouse_pipeline.py", line 73, in <module>
+    "depends_on_past": false,
+NameError: name 'false' is not defined
+[2026-10-13T14:10:59.054+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/lakehouse_pipeline.py
+[2026-10-13T14:10:59.073+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/lakehouse_pipeline.py took 0.225 seconds
+[2026-10-13T14:11:29.252+0000] {processor.py:161} INFO - Started process (PID=365) to work on /opt/airflow/dags/lakehouse_pipeline.py
+[2026-10-13T14:11:29.253+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/lakehouse_pipeline.py for tasks to queue
+[2026-10-13T14:11:29.254+0000] {logging_mixin.py:188} INFO - [2026-10-13T14:11:29.254+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/lakehouse_pipeline.py
+[2026-10-13T14:11:29.450+0000] {logging_mixin.py:188} INFO - [2026-10-13T14:11:29.445+0000] {dagbag.py:348} ERROR - Failed to import: /opt/airflow/dags/lakehouse_pipeline.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.10/site-packages/airflow/models/dagbag.py", line 344, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 883, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "/opt/airflow/dags/lakehouse_pipeline.py", line 73, in <module>
+    "depends_on_past": false,
+NameError: name 'false' is not defined
+[2026-10-13T14:11:29.451+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/lakehouse_pipeline.py
+[2026-10-13T14:11:29.470+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/lakehouse_pipeline.py took 0.221 seconds
+[2026-10-13T14:11:59.580+0000] {processor.py:161} INFO - Started process (PID=371) to work on /opt/airflow/dags/lakehouse_pipeline.py
+[2026-10-13T14:11:59.582+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/lakehouse_pipeline.py for tasks to queue
+[2026-10-13T14:11:59.583+0000] {logging_mixin.py:188} INFO - [2026-10-13T14:11:59.583+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/lakehouse_pipeline.py
+[2026-10-13T14:11:59.801+0000] {logging_mixin.py:188} INFO - [2026-10-13T14:11:59.788+0000] {dagbag.py:348} ERROR - Failed to import: /opt/airflow/dags/lakehouse_pipeline.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.10/site-packages/airflow/models/dagbag.py", line 344, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 883, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "/opt/airflow/dags/lakehouse_pipeline.py", line 73, in <module>
+    "depends_on_past": false,
+NameError: name 'false' is not defined
+[2026-10-13T14:11:59.805+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/lakehouse_pipeline.py
+[2026-10-13T14:11:59.825+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/lakehouse_pipeline.py took 0.247 seconds
+[2026-10-13T14:12:44.172+0000] {processor.py:161} INFO - Started process (PID=232) to work on /opt/airflow/dags/lakehouse_pipeline.py
+[2026-10-13T14:12:44.174+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/lakehouse_pipeline.py for tasks to queue
+[2026-10-13T14:12:44.177+0000] {logging_mixin.py:188} INFO - [2026-10-13T14:12:44.177+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/lakehouse_pipeline.py
+[2026-10-13T14:12:44.409+0000] {logging_mixin.py:188} INFO - [2026-10-13T14:12:44.405+0000] {dagbag.py:348} ERROR - Failed to import: /opt/airflow/dags/lakehouse_pipeline.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.10/site-packages/airflow/models/dagbag.py", line 344, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 883, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "/opt/airflow/dags/lakehouse_pipeline.py", line 73, in <module>
+    "depends_on_past": false,
+NameError: name 'false' is not defined
+[2026-10-13T14:12:44.412+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/lakehouse_pipeline.py
+[2026-10-13T14:12:44.432+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/lakehouse_pipeline.py took 0.262 seconds
+[2026-10-13T14:13:14.737+0000] {processor.py:161} INFO - Started process (PID=260) to work on /opt/airflow/dags/lakehouse_pipeline.py
+[2026-10-13T14:13:14.739+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/lakehouse_pipeline.py for tasks to queue
+[2026-10-13T14:13:14.740+0000] {logging_mixin.py:188} INFO - [2026-10-13T14:13:14.740+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/lakehouse_pipeline.py
+[2026-10-13T14:13:14.976+0000] {logging_mixin.py:188} INFO - [2026-10-13T14:13:14.971+0000] {dagbag.py:348} ERROR - Failed to import: /opt/airflow/dags/lakehouse_pipeline.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.10/site-packages/airflow/models/dagbag.py", line 344, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 883, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "/opt/airflow/dags/lakehouse_pipeline.py", line 73, in <module>
+    "depends_on_past": false,
+NameError: name 'false' is not defined
+[2026-10-13T14:13:14.977+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/lakehouse_pipeline.py
+[2026-10-13T14:13:15.003+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/lakehouse_pipeline.py took 0.270 seconds
+[2026-10-13T14:13:44.963+0000] {processor.py:161} INFO - Started process (PID=267) to work on /opt/airflow/dags/lakehouse_pipeline.py
+[2026-10-13T14:13:44.964+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/lakehouse_pipeline.py for tasks to queue
+[2026-10-13T14:13:44.966+0000] {logging_mixin.py:188} INFO - [2026-10-13T14:13:44.965+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/lakehouse_pipeline.py
+[2026-10-13T14:13:45.188+0000] {logging_mixin.py:188} INFO - [2026-10-13T14:13:45.184+0000] {dagbag.py:348} ERROR - Failed to import: /opt/airflow/dags/lakehouse_pipeline.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.10/site-packages/airflow/models/dagbag.py", line 344, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 883, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "/opt/airflow/dags/lakehouse_pipeline.py", line 83, in <module>
+    catchup=false,
+NameError: name 'false' is not defined
+[2026-10-13T14:13:45.194+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/lakehouse_pipeline.py
+[2026-10-13T14:13:45.221+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/lakehouse_pipeline.py took 0.261 seconds
+[2026-10-13T14:14:05.400+0000] {processor.py:161} INFO - Started process (PID=273) to work on /opt/airflow/dags/lakehouse_pipeline.py
+[2026-10-13T14:14:05.402+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/lakehouse_pipeline.py for tasks to queue
+[2026-10-13T14:14:05.404+0000] {logging_mixin.py:188} INFO - [2026-10-13T14:14:05.403+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/lakehouse_pipeline.py
+[2026-10-13T14:14:05.738+0000] {processor.py:840} INFO - DAG(s) 'lakehouse_landing_pipeline' retrieved from /opt/airflow/dags/lakehouse_pipeline.py
+[2026-10-13T14:14:05.956+0000] {logging_mixin.py:188} INFO - [2026-10-13T14:14:05.955+0000] {override.py:1769} INFO - Created Permission View: can read on DAG:lakehouse_landing_pipeline
+[2026-10-13T14:14:05.965+0000] {logging_mixin.py:188} INFO - [2026-10-13T14:14:05.964+0000] {override.py:1769} INFO - Created Permission View: can delete on DAG:lakehouse_landing_pipeline
+[2026-10-13T14:14:05.972+0000] {logging_mixin.py:188} INFO - [2026-10-13T14:14:05.972+0000] {override.py:1769} INFO - Created Permission View: can edit on DAG:lakehouse_landing_pipeline
+[2026-10-13T14:14:05.975+0000] {logging_mixin.py:188} INFO - [2026-10-13T14:14:05.975+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-10-13T14:14:05.985+0000] {logging_mixin.py:188} INFO - [2026-10-13T14:14:05.984+0000] {dag.py:3058} INFO - Creating ORM DAG for lakehouse_landing_pipeline
+[2026-10-13T14:14:05.994+0000] {logging_mixin.py:188} INFO - [2026-10-13T14:14:05.994+0000] {dag.py:3823} INFO - Setting next_dagrun for lakehouse_landing_pipeline to None, run_after=None
+[2026-10-13T14:14:06.058+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/lakehouse_pipeline.py took 0.660 seconds
+[2026-10-13T14:14:36.416+0000] {processor.py:161} INFO - Started process (PID=287) to work on /opt/airflow/dags/lakehouse_pipeline.py
+[2026-10-13T14:14:36.419+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/lakehouse_pipeline.py for tasks to queue
+[2026-10-13T14:14:36.421+0000] {logging_mixin.py:188} INFO - [2026-10-13T14:14:36.421+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/lakehouse_pipeline.py
+[2026-10-13T14:14:36.686+0000] {processor.py:840} INFO - DAG(s) 'lakehouse_landing_pipeline' retrieved from /opt/airflow/dags/lakehouse_pipeline.py
+[2026-10-13T14:14:36.710+0000] {logging_mixin.py:188} INFO - [2026-10-13T14:14:36.710+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-10-13T14:14:36.724+0000] {logging_mixin.py:188} INFO - [2026-10-13T14:14:36.724+0000] {dag.py:3823} INFO - Setting next_dagrun for lakehouse_landing_pipeline to None, run_after=None
+[2026-10-13T14:14:36.742+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/lakehouse_pipeline.py took 0.329 seconds
+[2026-10-13T14:15:06.986+0000] {processor.py:161} INFO - Started process (PID=293) to work on /opt/airflow/dags/lakehouse_pipeline.py
+[2026-10-13T14:15:06.990+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/lakehouse_pipeline.py for tasks to queue
+[2026-10-13T14:15:06.993+0000] {logging_mixin.py:188} INFO - [2026-10-13T14:15:06.992+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/lakehouse_pipeline.py
+[2026-10-13T14:15:07.282+0000] {processor.py:840} INFO - DAG(s) 'lakehouse_landing_pipeline' retrieved from /opt/airflow/dags/lakehouse_pipeline.py
+[2026-10-13T14:15:07.307+0000] {logging_mixin.py:188} INFO - [2026-10-13T14:15:07.307+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-10-13T14:15:07.452+0000] {logging_mixin.py:188} INFO - [2026-10-13T14:15:07.452+0000] {dag.py:3823} INFO - Setting next_dagrun for lakehouse_landing_pipeline to None, run_after=None
+[2026-10-13T14:15:07.476+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/lakehouse_pipeline.py took 0.492 seconds

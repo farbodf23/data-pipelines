@@ -1,0 +1,89 @@
+Here is the step-by-step execution plan and key learnings for building **Project 3: The Orchestrated Data Lakehouse Pipeline (Airflow + MinIO + Parquet + Postgres)**.
+
+---
+
+## 🗺️ Step-by-Step Execution Plan
+
+### Step 1: Spin Up the Multi-Service Stack (Docker Compose)
+
+* **Action:** Build a `docker-compose.yaml` that orchestrates four containers:
+1. **PostgreSQL** (Our data warehouse).
+2. **MinIO** (Local S3-compatible object storage, exposing a UI on port `9001` and an API on port `9000`).
+3. **Airflow Webserver & Scheduler** (The workflow orchestrator).
+
+
+* **Learning:** Managing multi-container dependencies where Airflow needs both the Postgres metadata database and MinIO storage service to be fully healthy before starting.
+
+### Step 2: Establish the Object Storage Landing Zone (MinIO)
+
+* **Action:** Write an initialization script or use the MinIO client (`mc`) to automatically create an S3 bucket named `landing-zone`.
+* **Learning:** Understanding how modern data architectures separate **storage** from **compute**. Raw data is no longer dumped into a local folder; it is uploaded to an object store via the S3 API (`boto3`).
+
+### Step 3: Build Task 1 — Extract & Land in S3 (Parquet Format)
+
+* **Action:** Write a Python script/function that:
+1. Fetches data from an API or CSV source.
+2. Converts the raw data into a compressed **Parquet** file (`data.parquet`) using Pandas and PyArrow.
+3. Uploads that Parquet file directly into your MinIO bucket.
+
+
+* **Learning:** Why data engineers prefer **Parquet over CSV**: Parquet retains explicit data types (integers stay integers, dates stay dates), supports blazing-fast columnar compression, and prevents schema drift during ingestion.
+
+### Step 4: Build Task 2 — Load from S3 to Postgres Staging
+
+* **Action:** Write a second task in your pipeline that:
+1. Downloads the Parquet file from MinIO.
+2. Reads it into a Pandas DataFrame.
+3. Bulk-loads it into your PostgreSQL `staging.raw_data` schema.
+
+
+* **Learning:** Practicing decoupling. Your ingestion phase and your warehouse-loading phase are now completely separate, modular steps that communicate via object storage.
+
+### Step 5: Build Task 3 — Transform and Model in Analytics
+
+* **Action:** Write a final task that executes SQL queries against PostgreSQL to transform data from `staging` into production-ready `analytics` tables (similar to your previous project, but now fully automated).
+* **Learning:** Implementing the complete ELT lifecycle inside a managed workflow.
+
+### Step 6: Orchestrate with Apache Airflow (DAG Design)
+
+* **Action:** Wrap Tasks 1, 2, and 3 inside an Airflow Python file using a **DAG (Directed Acyclic Graph)**:
+```python
+from airflow import DAG
+from airflow.operators.python import PythonOperator
+
+with DAG("lakehouse_etl_pipeline", ...):
+    extract_to_minio_task = PythonOperator(
+        task_id="extract_to_minio", python_callable=extract_and_upload
+    )
+    load_staging_task = PythonOperator(
+        task_id="load_staging", python_callable=load_s3_to_postgres
+    )
+    transform_analytics_task = PythonOperator(
+        task_id="transform_analytics", python_callable=run_sql_transformations
+    )
+
+    # Define execution order
+    extract_to_minio_task >> load_staging_task >> transform_analytics_task
+
+```
+
+
+
+```
+* **Learning:** Defining task dependencies, handling task failures, configuring automated schedules (e.g., daily runs), and viewing pipeline execution history via the Airflow Web UI (`http://localhost:8080`).
+
+---
+
+## 💡 Core Engineering Learnings You Will Take Away
+
+1. **Workflow Orchestration (Airflow):** Moving away from manual `docker run` or cron jobs to production-grade scheduling, automated retries, and task-level error logging.
+2. **Cloud-Native Storage Patterns:** Simulating a real data lake using MinIO, proving you can work seamlessly with S3 APIs (`boto3`) just like you would on AWS, GCP, or Azure.
+3. **Columnar Data Efficiency:** Gaining hands-on experience with Parquet serialization and understanding why it is the global standard for big data storage.
+4. **Idempotency & Retries:** Designing tasks so that if a pipeline crashes halfway through, rerunning it won't duplicate data or break your warehouse tables.
+
+<ElicitationsGroup message="Ready to start building Project 3?">
+  <Elicitation label="Draft the docker-compose.yaml file for Airflow and MinIO" query="Write the docker-compose.yaml file that sets up PostgreSQL, MinIO, and Apache Airflow together."/>
+  <Elicitation label="Write the complete Airflow DAG and Python pipeline script" query="Show me the Python code for the Airflow DAG and the tasks that interact with MinIO and PostgreSQL."/>
+</ElicitationsGroup>
+
+```

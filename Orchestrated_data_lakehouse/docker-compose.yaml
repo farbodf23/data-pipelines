@@ -49,10 +49,9 @@ services:
       - AIRFLOW__DATABASE__SQL_ALCHEMY_CONN=postgresql+psycopg2://postgres:postgres@postgres_warehouse:5432/warehouse
       - _PIP_ADDITIONAL_REQUIREMENTS=pandas boto3 pyarrow psycopg2-binary sqlalchemy
       - AIRFLOW__WEBSERVER__EXPOSE_CONFIG=True
-      -_AIRFLOW_WWW_USER_USERNAME: admin
-      -_AIRFLOW_WWW_USER_PASSWORD: admin123
+
     ports:
-      - "8080:8080"
+      - "8083:8080"
     command: standalone
     volumes:
       - ./dags:/opt/airflow/dags
@@ -77,3 +76,4 @@ services:
 volumes:
   pgdata_warehouse:
   localstack_data:
+

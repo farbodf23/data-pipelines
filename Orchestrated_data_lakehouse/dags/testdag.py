@@ -13,11 +13,11 @@ Variable.set("data_volume_is_large", False)
 
 
 def heavy_path():
-    print("kir to amin")
+    print(" amin")
 
 
 def light_path():
-    print("kir to ali")
+    print("ali")
 
 
 def choose_branch(**context):
